@@ -1,0 +1,7 @@
+{
+  "appId": "com.horish.neondrift",
+  "appName": "Neon Drift",
+  "webDir": "www",
+  "backgroundColor": "#0a0420",
+  "ios": { "contentInset": "always" }
+}
