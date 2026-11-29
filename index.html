@@ -2460,7 +2460,7 @@ $('impb').onclick=()=>{try{const s=$('impc').value.trim();if(s.indexOf('NDMAP1:'
 ['ed','mapsp','dlg'].forEach(id=>$(id).addEventListener('pointerdown',e=>e.stopPropagation()));
 
 /* ===== v6: cinematic post FX, engine sound, weather + wet road, tyre smoke, car dynamics ===== */
-let gfx='ultra',engOn=true;try{gfx=localStorage.getItem('nd-gfx')||(matchMedia('(pointer:coarse)').matches?'high':'ultra');engOn=localStorage.getItem('nd-eng')!=='0'}catch(e){}
+let gfx='ultra',engOn=true;try{gfx=localStorage.getItem('nd-gfx')||'high';engOn=localStorage.getItem('nd-eng')!=='0'}catch(e){}
 let composer=null,bloomP=null,finP=null,postOK=false,pSp=0;
 (function(){try{
  if(!ren.capabilities.isWebGL2||!(ren.extensions.has('EXT_color_buffer_float')||ren.extensions.has('EXT_color_buffer_half_float')))return;
